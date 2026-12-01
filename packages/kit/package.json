@@ -18,11 +18,11 @@
   },
   "devDependencies": {
     "@bnb/testing": "^0.0.0",
-    "@sveltejs/kit": "^2.70.3",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@sveltejs/kit": "^2.70.4",
+    "@vitest/coverage-v8": "^5.1.1",
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "evlog": "^2.30.1"
+    "evlog": "^2.37.1"
   }
 }
